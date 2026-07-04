@@ -12,5 +12,5 @@ wheels/
 # IDE
 .idea
 
-.env
+.env.example
 
